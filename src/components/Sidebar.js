@@ -102,7 +102,7 @@ export default function Sidebar() {
       >
         <div className="flex items-center md:flex-col">
           <Image
-            src="/images/your-avatar1.jpg"
+            src="/images/your-avatar2.png"
             alt="Aayushi"
             width={160}
             height={160}
@@ -114,7 +114,10 @@ export default function Sidebar() {
         </div>
         <div className="hidden md:block">
           <div className="flex space-x-5 text-3xl text-gray-500">
-            {/* ... your social links ... */}
+                  <a href="https://www.linkedin.com/..." className="hover:text-violet-950"><SiLinkedin/></a>
+                  <a href="https://github.com/..." className="hover:text-violet-950"><SiGithub/></a>
+                  <a href="https://1drv.ms/..." className="hover:text-violet-950"><IoDocumentText/></a>
+                  <a href="mailto:..." className="hover:text-violet-950"><SiGmail/></a>
           </div>
         </div>
         <div className="md:hidden">
@@ -154,7 +157,10 @@ export default function Sidebar() {
               <div onClick={() => setIsMenuOpen(false)} className="flex flex-col items-start flex-grow gap-y-8">
                 <SidebarNav />
                 <div className="flex space-x-6 text-3xl text-gray-500">
-                  {/* ... your social links ... */}
+                 <a href="https://www.linkedin.com/..." className="hover:text-violet-950"><SiLinkedin/></a>
+                  <a href="https://github.com/..." className="hover:text-violet-950"><SiGithub/></a>
+                  <a href="https://1drv.ms/..." className="hover:text-violet-950"><IoDocumentText/></a>
+                  <a href="mailto:..." className="hover:text-violet-950"><SiGmail/></a>
                 </div>
               </div>
             </motion.div>
