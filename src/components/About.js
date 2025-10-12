@@ -29,7 +29,7 @@ export default function About() {
       <div className="max-w-4xl mx-auto">
         <h2 className="text-black text-4xl font-bold text-center mb-8">About Me</h2>
         <p className="text-lg text-gray-700 text-center max-w-2xl mx-auto mb-12">
-          I'm a passionate developer with a love for creating clean, intuitive, and performant web applications. My journey in tech is driven by a desire to solve problems and build beautiful digital experiences.
+          I&apos;m a passionate developer with a love for creating clean, intuitive, and performant web applications. My journey in tech is driven by a desire to solve problems and build beautiful digital experiences.
         </p>
         
         <h3 className="text-black text-3xl font-bold text-center mb-8">My Skills</h3>

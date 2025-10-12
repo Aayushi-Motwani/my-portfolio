@@ -84,7 +84,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            &lt;Hello, I'm <span className="text-violet-900 md:text-violet-950">Aayushi!</span>&gt;
+            &lt;Hello, I&apos;m <span className="text-violet-900 md:text-violet-950">Aayushi!</span>&gt;
           </motion.h1>
         </div>
 

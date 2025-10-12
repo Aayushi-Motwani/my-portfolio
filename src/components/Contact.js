@@ -15,7 +15,7 @@ export default function Contact() {
       <div className="max-w-4xl mx-auto text-center">
         <h2 className="text-black text-4xl font-bold mb-4">Get in Touch</h2>
         <p className="text-lg text-gray-700 mb-8">
-          I'm always open to discussing new projects or opportunities. Feel free to reach out!
+          I&apos;m always open to discussing new projects or opportunities. Feel free to reach out!
         </p>
         <a 
           href="mailto:motwaniaayushi440@gmail.com"
