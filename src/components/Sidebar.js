@@ -1,80 +1,3 @@
-// // src/components/Sidebar.js
-// "use client";
-
-// import { useState } from 'react';
-// import Image from 'next/image';
-// import SidebarNav from '@/components/SidebarNav';
-// import { SiLinkedin, SiGithub, SiGmail } from "react-icons/si";
-// import { IoDocumentText } from "react-icons/io5";
-// import { AiOutlineClose } from "react-icons/ai";
-
-// export default function Sidebar() {
-//   // State to manage whether the mobile menu is open or closed
-//   const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-//   return (
-//     <>
-//       {/* --- SIDEBAR / HEADER --- */}
-//       <aside 
-//         className="
-//           /* --- Mobile Styles --- */
-//           flex flex-row justify-between items-center p-4 border-b
-//           /* --- Desktop Styles --- */
-//           md:flex-col md:fixed md:w-80 md:h-screen md:p-8 md:border-r md:border-b-0
-//         "
-//       >
-//         <div className="flex items-center md:flex-col">
-//           <Image
-//             src="/images/your-avatar1.jpg"
-//             alt="Aayushi"
-//             width={160}
-//             height={160}
-//             className="w-16 h-16 md:w-40 md:h-40 rounded-full object-cover md:mb-12"
-//           />
-//           <div className="hidden md:block">
-//             <SidebarNav />
-//           </div>
-//         </div>
-//         <div className="hidden md:block">
-//           <div className="flex space-x-5 text-3xl text-gray-500">
-//             {/* ... your social links ... */}
-//           </div>
-//         </div>
-//         {/* Hamburger Menu Button (Mobile Only) */}
-//         <div className="md:hidden">
-//           <button onClick={() => setIsMenuOpen(true)} className="text-3xl">
-//             ☰
-//           </button>
-//         </div>
-//       </aside>
-
-//       {/* --- MOBILE MENU OVERLAY --- */}
-//       {isMenuOpen && (
-//         <div className="fixed inset-0 bg-white z-50 p-4 flex flex-col md:hidden">
-//           <div className="flex justify-end mb-8">
-//             <button onClick={() => setIsMenuOpen(false)} className="text-4xl">
-//               <AiOutlineClose />
-//             </button>
-//           </div>
-          
-//           {/* We need to re-create the nav and social links for the mobile menu */}
-//           <div onClick={() => setIsMenuOpen(false)} className="flex flex-col items-center justify-center flex-grow gap-y-8">
-//             <SidebarNav />
-//             <div className="flex space-x-8 text-4xl text-gray-500">
-//               <a href="https://www.linkedin.com/..." className="hover:text-violet-950"><SiLinkedin/></a>
-//               <a href="https://github.com/..." className="hover:text-violet-950"><SiGithub/></a>
-//               <a href="https://1drv.ms/..." className="hover:text-violet-950"><IoDocumentText/></a>
-//               <a href="mailto:..." className="hover:text-violet-950"><SiGmail/></a>
-//             </div>
-//           </div>
-//         </div>
-//       )}
-//     </>
-//   );
-// }
-// 
-
-// ==========================================================
 
 // src/components/Sidebar.js
 "use client";
@@ -114,10 +37,10 @@ export default function Sidebar() {
         </div>
         <div className="hidden md:block">
           <div className="flex space-x-5 text-3xl text-gray-500">
-                  <a href="https://www.linkedin.com/..." className="hover:text-violet-950"><SiLinkedin/></a>
-                  <a href="https://github.com/..." className="hover:text-violet-950"><SiGithub/></a>
-                  <a href="https://1drv.ms/..." className="hover:text-violet-950"><IoDocumentText/></a>
-                  <a href="mailto:..." className="hover:text-violet-950"><SiGmail/></a>
+                  <a href="https://www.linkedin.com/in/aayushi-motwani-71b1872b6/" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><SiLinkedin/></a>
+                  <a href="https://github.com/Aayushi-Motwani" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><SiGithub/></a>
+                  <a href="https://drive.google.com/drive/folders/1kFf5iO6JaXdYGOiVNAJDK88YWcDgGBLn?usp=sharing" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><IoDocumentText/></a>
+                  <a href="https://mail.google.com/mail/u/0/#inbox?compose=DmwnWtMhGTTvLVSJzFPWdVHKFqrgkbDQgHvLVQQVLXvzgxFRMwMVQccLKSzhtDzpfSrsxdnXpWGB" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><SiGmail/></a>
           </div>
         </div>
         <div className="md:hidden">
@@ -157,10 +80,10 @@ export default function Sidebar() {
               <div onClick={() => setIsMenuOpen(false)} className="flex flex-col items-start flex-grow gap-y-8">
                 <SidebarNav />
                 <div className="flex space-x-6 text-3xl text-gray-500">
-                 <a href="https://www.linkedin.com/..." className="hover:text-violet-950"><SiLinkedin/></a>
-                  <a href="https://github.com/..." className="hover:text-violet-950"><SiGithub/></a>
-                  <a href="https://1drv.ms/..." className="hover:text-violet-950"><IoDocumentText/></a>
-                  <a href="mailto:..." className="hover:text-violet-950"><SiGmail/></a>
+                 <a href="https://www.linkedin.com/in/aayushi-motwani-71b1872b6/" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><SiLinkedin/></a>
+                  <a href="https://github.com/Aayushi-Motwani" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><SiGithub/></a>
+                  <a href="https://drive.google.com/drive/folders/1kFf5iO6JaXdYGOiVNAJDK88YWcDgGBLn?usp=sharing" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><IoDocumentText/></a>
+                  <a href="mailto:..." target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><SiGmail/></a>
                 </div>
               </div>
             </motion.div>
