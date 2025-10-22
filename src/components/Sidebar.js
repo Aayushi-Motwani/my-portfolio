@@ -39,7 +39,7 @@ export default function Sidebar() {
           <div className="flex space-x-5 text-3xl text-gray-500">
                   <a href="https://www.linkedin.com/in/aayushi-motwani-71b1872b6/" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><SiLinkedin/></a>
                   <a href="https://github.com/Aayushi-Motwani" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><SiGithub/></a>
-                  <a href="https://drive.google.com/drive/folders/1kFf5iO6JaXdYGOiVNAJDK88YWcDgGBLn?usp=sharing" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><IoDocumentText/></a>
+                  <a href="https://1drv.ms/i/c/d24006f0d4368d17/ESAvr_dP279Ou76mSL_UoyQBNUfq2VnxupMJ8i1fgIZx-A?e=B0yVW0" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><IoDocumentText/></a>
                   <a href="https://mail.google.com/mail/u/0/#inbox?compose=DmwnWtMhGTTvLVSJzFPWdVHKFqrgkbDQgHvLVQQVLXvzgxFRMwMVQccLKSzhtDzpfSrsxdnXpWGB" target="_blank" rel="noopener noreferrer" className="hover:text-violet-950"><SiGmail/></a>
           </div>
         </div>
